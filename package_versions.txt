@@ -41,7 +41,7 @@ cairo                                                                         1.
 catatonit                                                                     0.2.1-2                               alpm                           
 certifi                                                                       2026.11.20                            python                         
 cffi                                                                          2.1.1                                 python                         
-chromium                                                                      158.0.8127.88-2                       alpm                           
+chromium                                                                      158.0.8127.107-1                      alpm                           
 click                                                                         8.5.1                                 python                         
 cmake                                                                         4.5.1-1                               alpm                           
 command-line-arguments                                                        UNKNOWN                               go-module                      
